@@ -46,3 +46,69 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s02f14,5450,Pedestrian,TA,TC,3,E6,chinh,co,T,Xoa hop ma/khong co vat that [R-03043-06]
 1,L1,s03f22,,Car,TA,TC,3,E5,chinh,co,T,Them vat thieu cach 59.2m [R-03043-02]
 1,L1,s05f38,,Car,TA,TC,3,E5,chinh,co,T,Them vat thieu cach 53.1m [R-03043-02]
+1,L3,s01f22,5944,Bus,TC,TA,2,E8,nhe,co,T,Sedan bạc phía gần che phần hông dưới của xe buýt trên cam05/cam06. Bật occluded=1 [R-03043-01]
+1,L3,s02f22,,Pedestrian,TC,TA,2,E5,nang,co,T,"Cam01/cam03 thấy người áo xanh đứng ở nhà chờ, phần chân bị thùng rác che. LiDAR có cụm điểm ở tầm 27,5 m và bản T chưa có hộp. Thêm Pedestrian ID 8515 trong CSV K1 [R-03043-02]"
+1,L3,s02f22,5797,Car,TC,TA,2,E8,nhe,co,PL,Dải phân cách kim loại chắn bánh và thân dưới xe trắng trên cam05. Bật occluded=1 [R-03043-01]
+1,L3,s02f22,5799,Car,TC,TA,2,E8,nhe,co,PL,Lan can dải phân cách chắn hai bánh và thân dưới Audi trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L3,s02f22,5802,Car,TC,TA,2,E8,nhe,co,PL,Xe trắng gần hơn che phần đuôi xe bạc trên cam09; cam05 thấy thân dưới sau lan can. Bật occluded=1 [R-03043-01]
+1,L3,s02f22,5804,Car,TC,TA,2,E8,nhe,co,PL,"Dải phân cách chắn gầm xe tối màu, xe trắng che một phần thân trên cam09. Bật occluded=1 [R-03043-01]"
+1,L3,s02f22,5822,Cyclist,TC,TA,2,E6,chinh,co,PL,"Xe máy xanh dựng ở lề, thấy yên trống trên cam01/cam07. Xóa hộp Cyclist vì thiếu người lái theo lớp cố định [R-03043-02]"
+1,L3,s02f22,5949,Cyclist,TC,TA,2,E6,chinh,co,T,"Xe máy xanh đậm dựng cạnh xe có áo phủ, không có người lái trên cam07/cam08. Xóa hộp Cyclist vì thiếu người lái theo lớp cố định [R-03043-02]"
+1,L3,s02f22,5950,Cyclist,TC,TA,2,E6,chinh,co,T,"Áo phủ tím gắn với xe máy đang dựng, yên xe trống trên cam07/cam08. Xóa hộp Cyclist vì thiếu người lái theo lớp cố định [R-03043-02]"
+1,L3,s02f22,5952,Cyclist,TC,TA,2,E6,chinh,co,T,"Xe tay ga đỏ dựng ở gốc cây, vật xanh là áo phủ và yên không có người trên cam01/cam07. Xóa hộp Cyclist vì thiếu người lái theo lớp cố định [R-03043-02]"
+1,L3,s03f06,5832,Car,TC,TA,2,E8,nhe,co,PL,Sedan bạc phía gần che phần đầu xe xám trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L3,s03f06,5838,Car,TC,TA,2,E8,nhe,co,PL,Hatchback đen phía trước che góc dưới bên trái của van trên cam03/cam06. Bật occluded=1 [R-03043-01]
+1,L3,s03f06,5839,Cyclist,TC,TA,2,E8,nhe,co,PL,Bụi cây tiền cảnh chắn phần bánh của xe máy đang có người lái trên cam07/cam08. Bật occluded=1 [R-03043-01]
+1,L3,s03f06,5841,Car,TC,TA,2,E1,nang,co,PL,"Đèn hậu xe đỏ hướng về camera trước cam03, cùng luồng xe chạy ra trước. Hộp quay ngược khoảng 180°, đã đảo yaw [R-03043-03]"
+1,L3,s03f06,5841,Car,TC,TA,2,E8,nhe,co,PL,Thân xe tải nhẹ phía gần che một phần xe đỏ trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L3,s03f06,5848,Car,TC,TA,2,E4,chinh,co,PL,Cam01/cam03 thấy thùng chở hàng hở tách khỏi cabin của xe tải nhẹ. Đổi Car thành Truck [R-03043-05]
+1,L3,s03f06,5848,Car,TC,TA,2,E8,nhe,co,PL,Sedan đen phía gần che phần dưới bên phải của xe tải thùng hở trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L3,s03f06,5957,Car,TC,TA,2,E8,nhe,co,T,Sedan xám phía gần che phần dưới đầu van trắng trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L3,s03f38,5873,Cyclist,TC,TA,2,E2,chinh,co,PL,"Đáy cũ z=-1,406 m, dải điểm nền ngay cạnh bánh z≈-1,725 m, chênh 0,319 m. Cam07/cam08 thấy bánh dưới mép hộp. Hạ tâm z còn -0,916 m [R-03043-04]"
+1,L3,s04f38,5889,Car,TC,TA,2,E8,nhe,co,PL,Rào vàng chắn phần bánh và thân dưới sedan bạc trên cam05. Bật occluded=1 [R-03043-01]
+1,L3,s04f38,5890,Car,TC,TA,2,E8,nhe,co,PL,Rào vàng phía gần che phần bánh của xe bạc trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L3,s04f38,5896,Car,TC,TA,2,E8,nhe,co,PL,Xe bạc gần máy che góc đầu xe trắng trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L3,s04f38,5900,Cyclist,TC,TA,2,E8,nhe,co,PL,Sedan đỏ che thân dưới và bánh xe của người lái đội mũ trắng trên cam01/cam07. Bật occluded=1 [R-03043-01]
+1,L3,s04f38,5959,Truck,TC,TA,2,E8,nhe,co,T,Rào vàng chắn bánh và thân dưới xe ben trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L3,s05f22,5909,Car,TC,TA,2,E8,nhe,co,PL,Dải cây tiền cảnh chắn bánh và thân dưới của sedan ở xa trên cam09. Bật occluded=1 [R-03043-01]
+1,L3,s05f22,5927,Cyclist,TC,TA,2,E8,nhe,co,PL,Người đi xe ở gần hơn che một phần xe hai bánh ở phía sau trên cam01/cam07. Bật occluded=1 [R-03043-01]
+1,L3,s05f22,5931,Car,TC,TA,2,E1,nang,co,PL,"Cam09 nhìn vào mặt trước cabin xe tải ở phía sau xe thu dữ liệu. Đổi yaw từ 1,583 rad sang 4,725 rad theo hướng đầu xe [R-03043-03]"
+1,L3,s05f22,5931,Car,TC,TA,2,E2,chinh,co,PL,"Đáy cũ z≈0,07 m, mặt đường lân cận z≈-1,51 m theo điểm LiDAR, hộp chỉ bao phần trên cabin. Căn đáy ước lượng z=-1,56 m [R-03043-04]"
+1,L3,s05f22,5931,Car,TC,TA,2,E3,chinh,co,PL,"Hộp cũ cao 1,69 m. Điểm thân xe đạt z≈1,47 m và mặt đường lân cận z≈-1,51 m. Căn lại h=3,08 m, w=2,60 m và ước lượng l=6,40 m theo Bảng 4.3 vì ảnh chỉ thấy đầu và một phần thân [R-03043-06]"
+1,L3,s05f22,5931,Car,TC,TA,2,E4,chinh,co,PL,"Cam09, cam05 và cam08 thấy cabin cao và thân xe tải xanh phía sau sedan. Đổi Car thành Truck [R-03043-05]"
+1,L3,s05f22,5931,Car,TC,TA,2,E8,nhe,co,PL,Xe con ngay phía trước che phần cabin dưới và bánh của xe tải trên cam09/cam05/cam08. Bật occluded=1 [R-03043-01]
+1,L3,s05f22,5960,Cyclist,TC,TA,2,E3,chinh,co,T,"Hộp dài 1,345 m. Cam01/cam07 thấy một phần đầu xe máy vượt mép hộp. Dải điểm phía đầu kéo dài khoảng 0,47 m ngoài mặt hộp. Tăng l lên 1,90 m và dịch tâm 0,26 m theo chiều dài [R-03043-06]"
+1,L3,s05f22,5961,Cyclist,TC,TA,2,E8,nhe,co,T,"Cam07 thấy mũ bảo hiểm và phần trên người lái, dải cây che phần dưới. Bật occluded=1 [R-03043-01]"
+1,L3,s05f22,5962,Cyclist,TC,TA,2,E8,nhe,co,T,"Cam09 thấy phần trên người tại vị trí hộp, dải cây che vùng bánh xe. Bật occluded=1 [R-03043-01]"
+1,L2,s01f14,5971,Car,TB,TA,3,E8,nhe,co,K1,Dải cây đỏ chắn phần thân dưới và bánh xe trắng trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L2,s01f14,5977,Bus,TB,TA,3,E8,nhe,co,K1,Sedan bạc tiền cảnh chắn góc dưới bên trái xe buýt trên cam03/cam06. Bật occluded=1 [R-03043-01]
+1,L2,s02f06,,Car,TB,TA,3,E5,chinh,co,K1,"Cam07/cam08 thấy mui và hông xe đen sau tán cây, LiDAR có 76 điểm trong hộp cách 34,47 m. K1 xóa hộp T ID 8442. Khôi phục hình học và đánh dấu che khuất. Ghi ID 8516 trong snapshot K2 [R-03043-02]"
+1,L2,s02f06,,Car,TB,TA,3,E5,chinh,co,K1,"Cam07/cam08 thấy hông xe xanh sau bụi cây, LiDAR có 125 điểm trong hộp cách 35,18 m. K1 xóa hộp T ID 8444. Khôi phục hình học và đánh dấu che khuất. Ghi ID 8517 trong snapshot K2 [R-03043-02]"
+1,L2,s02f06,5979,Car,TB,TA,3,E8,nhe,co,PL,Dải cây chắn bánh và thân dưới xe trắng trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s02f06,5986,Car,TB,TA,3,E8,nhe,co,PL,Lan can và trụ chắn phần bánh và thân dưới xe tối màu trên cam07. Bật occluded=1 [R-03043-01]
+1,L2,s02f06,5988,Cyclist,TB,TA,3,E1,nang,co,PL,Cam01/cam07 thấy tay lái và giỏ trước xe đạp ở phía đối diện đầu +X cũ. Đảo yaw khoảng 180° theo đầu xe [R-03043-03]
+1,L2,s02f06,5989,Cyclist,TB,TA,3,E8,nhe,co,PL,Người đi xe mặc áo trắng phía gần che một phần người lái và xe màu xanh trên cam07. Cam01 xác nhận hai xe. Bật occluded=1 [R-03043-01]
+1,L2,s02f06,5993,Bus,TB,TA,3,E8,nhe,co,K1,Xe đỏ phía gần chắn phần đầu dưới xe buýt trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s02f38,,Pedestrian,TB,TA,3,E5,nang,co,T,"Cam08 thấy người mặc áo khoác sáng đi cạnh người đã có hộp 6003. Cụm LiDAR riêng cách tâm 6003 khoảng 0,71 m, 154 điểm trong hộp mới ở 13,55 m. Thêm hộp người đi bộ. Ghi ID 8518 trong snapshot K2 [R-03043-02]"
+1,L2,s02f38,5995,Car,TB,TA,3,E8,nhe,co,K1,Trụ và lan can trắng chắn phần bánh và thân dưới xe trắng trên cam01/cam07. Bật occluded=1 [R-03043-01]
+1,L2,s02f38,5998,Car,TB,TA,3,E8,nhe,co,PL,Lan can dải phân cách chắn gầm và bánh xe trắng trên cam05/cam06. Bật occluded=1 [R-03043-01]
+1,L2,s02f38,6000,Car,TB,TA,3,E8,nhe,co,K1,Vật cản tối màu và trụ lan can chắn phần hông xe trắng trên cam07. Bật occluded=1 [R-03043-01]
+1,L2,s03f14,6007,Car,TB,TA,3,E8,nhe,co,K1,Mui và kính sau sedan đen phía gần che phần lớn thân xe trắng phía trước trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L2,s03f14,6008,Car,TB,TA,3,E8,nhe,co,K1,Xe màu bạc phía gần chắn phần đầu bên phải và hông dưới của xe trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s03f14,6009,Car,TB,TA,3,E8,nhe,co,K1,Thùng xe tải nhẹ phía gần chắn một phần đuôi xe đỏ trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L2,s03f14,6012,Car,TB,TA,3,E8,nhe,co,PL,Xe bạc phía gần chắn góc đầu sedan bạc phía sau trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s03f14,6061,Car,TB,TA,3,E6,chinh,co,K1,"Cam01/cam03/cam07 chỉ thấy mặt đường và vạch sang đường trong vùng hộp. LiDAR có 0 điểm trong hộp, đáy thấp hơn nền ước tính 1,32 m. Xóa hộp [R-03043-02]"
+1,L2,s03f14,6062,Car,TB,TA,3,E8,nhe,co,K1,Sedan phía gần che phần đầu dưới van trắng trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6023,Car,TB,TA,3,E8,nhe,co,K1,Sedan xám phía gần chắn phần sau bên phải của xe xanh trên cam07. Cam08 thấy xe xanh. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6026,Car,TB,TA,3,E8,nhe,co,K1,Xe tối màu cạnh phía gần chắn góc đầu bên phải xe trắng trên cam08/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6033,Car,TB,TA,3,E8,nhe,co,PL,Sedan xám phía gần chắn phần đầu dưới xe trắng trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6037,Car,TB,TA,3,E8,nhe,co,K1,Xe xám hai bên phía gần chắn góc đầu xe xanh trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6039,Car,TB,TA,3,E8,nhe,co,K1,Xe bạc tiền cảnh chắn phần đầu và hông phải của xe xanh trên cam01/cam03. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6040,Car,TB,TA,3,E8,nhe,co,PL,Xe tối màu và người lái xe máy ở gần che hai bên đầu xe xanh phía xa trên cam08/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6063,Car,TB,TA,3,E4,chinh,co,K1,Cam05/cam09 thấy thân thùng kín không có kính hành khách và hai cửa khoang hàng phía sau. Đổi Car thành Truck (van chở hàng) [R-03043-05]
+1,L2,s04f22,6063,Car,TB,TA,3,E8,nhe,co,K1,Sedan bạc và trụ chắn thân dưới và bánh của van chở hàng trắng trên cam05/cam09. Bật occluded=1 [R-03043-01]
+1,L2,s04f22,6068,Car,TB,TA,3,E3,chinh,khong,K1,"Hộp cao 2,43 m, vượt khoảng cao 1,65–2,10 m của van chở người trong Bảng 4.3. Cam05/cam06 thấy nhiều cửa kính hông. Chờ phân xử van chở người nóc cao hay minibus và kiểm lại nóc bằng LiDAR trước khi chỉnh [R-03043-06]"
+1,L2,s05f06,6050,Car,TB,TA,3,E8,nhe,co,K1,"Cam09 thấy van trắng thật với kính hông và đèn sau, dải cây đỏ chắn bánh và thân dưới. Bật occluded=1 [R-03043-01]"
+1,L2,s05f06,6051,Car,TB,TA,3,E8,nhe,co,K1,"Cam01 thấy hông và bánh sau xe xanh đậm, dải cây đỏ chắn phần đầu và thân dưới trên cam06. Bật occluded=1 [R-03043-01]"
+1,L2,s05f06,6054,Car,TB,TA,3,E8,nhe,co,K1,Xe tải xanh phía gần chắn một phần đầu xe trắng trên cam09. Cam08 xác nhận xe trắng. Bật occluded=1 [R-03043-01]
+1,L2,s05f06,6055,Car,TB,TA,3,E8,nhe,co,PL,Sedan xám phía gần chắn góc đuôi dưới bên trái của van đỏ trên cam03. Bật occluded=1 [R-03043-01]
