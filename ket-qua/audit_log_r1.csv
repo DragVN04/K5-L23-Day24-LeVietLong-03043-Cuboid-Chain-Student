@@ -1,0 +1,15 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f06,5422,Truck,TA,TB,2,E2,chinh,co,PL,"Đáy hộp cao hơn mặt đường 0,33 m theo R_DAY; đã hạ z đáy chạm ground_z [R-03043-04]"
+1,L1,s01f06,5422,Truck,TA,TB,2,E8,nhe,co,T,Mũi xe bị xe đi trước và dải phân cách che khuất một phần trên cam05; đã bật occluded=1 [R-03043-01]
+1,L1,s01f06,5427,Truck,TA,TB,2,E8,nhe,co,T,Xe tải bị xe con phía trước che khuất phần đầu/thân trên cam09; đã bật occluded=1 [R-03043-01]
+1,L1,s01f06,5429,Truck,TA,TB,2,E4,chinh,co,T,"Trên cam03 là xe con sedan không phải xe tải/van; đã sửa Truck->Car và thu w=1,95 m [R-03043-05]"
+1,L1,s01f38,5433,Car,TA,TB,2,E8,nhe,co,T,Đầu xe bị xe con phía trước che một phần trên cam09; đã bật occluded=1 [R-03043-01]
+1,L1,s02f14,5441,Car,TA,TB,2,E8,nhe,co,T,Xe bị rào chắn và xe làn trong che khuất một phần trên cam05; đã bật occluded=1 [R-03043-01]
+1,L1,s02f14,5446,Car,TA,TB,2,E8,nhe,co,T,Xe bị xe làn kế và rào chắn che một phần thân trên cam03; đã bật occluded=1 [R-03043-01]
+1,L1,s02f14,5447,Car,TA,TB,2,E8,nhe,co,T,Xe phía sau bị #5446 và rào chắn che khuất trên cam03; đã bật occluded=1 [R-03043-01]
+1,L1,s02f14,5448,Truck,TA,TB,2,E8,nhe,co,T,Xe van bị xe con bên phải che khuất phần đuôi trên cam09; đã bật occluded=1 [R-03043-01]
+1,L1,s03f22,5453,Car,TA,TB,2,E2,chinh,co,PL,"Đáy hộp lơ lửng cao hơn mặt đường 0,35 m theo R_DAY; đã hạ z đáy chạm ground_z [R-03043-04]"
+1,L1,s03f22,5456,Car,TA,TB,2,E2,chinh,co,PL,"Đáy hộp cao hơn mặt đường 0,30 m theo R_DAY; đã hạ z đáy chạm ground_z [R-03043-04]"
+1,L1,s03f22,5463,Cyclist,TA,TB,2,E1,nang,co,T,Cyclist ngược đầu 180 độ so với tay lái trên cam06 và hướng chạy +Y; đã xoay yaw +180 độ [R-03043-03]
+1,L1,s03f22,5481,Car,TA,TB,2,E4,chinh,co,T,"Van thùng lớn (5,85x1,92x2,61 m) chở hàng trên cam09 bị gán Car; đã sửa thành Truck [R-03043-05]"
+1,L1,s04f06,5488,Truck,TA,TB,2,E8,nhe,co,T,Xe tải bị hàng rào chắn phần thân dưới trên cam03; đã bật occluded=1 [R-03043-01]
