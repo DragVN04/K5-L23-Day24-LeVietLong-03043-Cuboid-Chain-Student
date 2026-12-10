@@ -3,6 +3,14 @@
 - Mã học viên `2A202603200` · Mã vai `TC`.
 - Phụ trách audit, snapshot, báo cáo cải thiện và đối chiếu Gold.
 
+## 6 frame phần việc L3
+
+Bộ tự chọn từ Data-VF để thực hành. Dùng cùng danh sách cho PointPillars, CVAT và cả hai vòng kiểm.
+
+`s01f22`, `s02f22`, `s03f06`, `s03f38`, `s04f38`, `s05f22`
+
+Danh sách cho tùy chọn `--frames` nằm ở `local/frames_L3.txt`.
+
 ## Lịch CVAT
 
 | Vòng | Lượt 1 · Tác giả | Lượt 2 · K1 | Lượt 3 · K2 |
@@ -10,7 +18,7 @@
 | 1 | L3 · `r1_L3_T.csv` | L2 · `r1_L2_K1.csv` | L1 · `r1_L1_K2.csv` |
 | 2 | L3 · `r2_L3_T.csv` | L1 · `r2_L1_K1.csv` | L2 · `r2_L2_K2.csv` |
 
-- **T2 · L3.** Kiểm đúng 6 frame Coach giao, ghi ID task CVAT, nạp pre-label PointPillars theo cấu hình chung và lưu `r0_L3.csv` trước khi sửa. Nếu Coach đã nạp đúng pre-label, xuất r0 từ task có sẵn.
+- **T2 · L3.** Đối chiếu 6 frame ở trên với task CVAT, ghi ID task, nạp pre-label PointPillars theo cấu hình chung và lưu `r0_L3.csv` trước khi sửa. Nếu Coach đã nạp đúng pre-label, xuất r0 từ task có sẵn.
 - **T3 · Vòng 1.** Sửa pre-label của L3 theo guideline v0. Khi làm K1/K2, kiểm trên CVAT local của tác giả, ghi mỗi lỗi một dòng audit và ghi nguồn `T`, `K1` hoặc `PL` ở lượt K2. Xuất snapshot ngay sau mỗi lượt vào `ket-qua/snapshots/`.
 - **T6 · Vòng 2.** Bắt đầu từ bản K2 vòng 1 và dùng guideline v1. Trước khi chuyền, chạy `checks.py` trên snapshot vừa lưu, xử lý cờ hoặc ghi lý do giữ lại. Ghi số cờ còn lại và điền `co_bi_script_co` trong audit vòng 2.
 
