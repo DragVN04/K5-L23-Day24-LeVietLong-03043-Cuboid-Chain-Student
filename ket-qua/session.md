@@ -32,3 +32,9 @@ T là tác giả. K1 và K2 kiểm nối tiếp trên CVAT local của tác gi�
 - Dùng trọng số `epoch_160.pth` và cấu hình lưu trong `local/cvat/pp_L1_from3.json`, với ngưỡng điểm tin cậy `0,10`. Bản sao cấu hình và JSON của lần chạy lại nằm trong `local/r0_L1_rebuilt/`.
 - Kết quả có **188 cuboid**. Dự đoán trên `s02f14`, `s03f22`, `s04f06` và `s05f38` khớp hoàn toàn với JSON còn lưu. Hai frame `s01f06` và `s01f38` được chạy lại bằng cùng cấu hình.
 - SHA256 của CSV là `eaddef515759652fd5c111316ac8e9b07ec88309d316930e063efb48dd58a664`. Việc dùng bản tái tạo thay cho snapshot gốc khi chấm còn chờ Coach xác nhận.
+
+## Chốt quy tắc vòng 2
+
+Coach giao TA (Lê Việt Long) quyết định guideline v1. TA duyệt ĐX-01 đến ĐX-04 theo audit vòng 1. Xem [phiếu đề xuất](cr_form.csv) và [lịch sử thay đổi](guideline_v1.md#lịch-sử-thay-đổi).
+
+Vòng 2 giữ nguyên tác giả và 18 frame, đổi chỗ K1/K2 theo [lịch vòng 2](schedule_r2.csv). Hồ sơ hiện chưa có đơn A hoặc B theo mục 9.2. Phạm vi đang áp dụng là 50 m và mỗi Cyclist dùng một hộp bao cả người lẫn xe.
