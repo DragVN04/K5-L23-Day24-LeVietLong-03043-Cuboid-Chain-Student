@@ -1,0 +1,11 @@
+snapshot,frame,box_id,ma_loi,luat,khop_audit
+r2_L1_K1.csv,s03f22,7286,E2,R_DAY,0
+r2_L1_K1.csv,s05f38,7326,E2,R_DAY,0
+r2_L1_T.csv,s03f22,6107,E2,R_DAY,0
+r2_L1_T.csv,s05f38,6145,E2,R_DAY,0
+r2_L3_K1.csv,s01f22,7332,E7,R_CENTER_SHIFT,0
+r2_L3_K1.csv,s01f22,7334,E2,R_DAY,0
+r2_L3_K1.csv,s03f06,7365,E2,R_DAY,0
+r2_L3_T.csv,s01f22,7332,E7,R_CENTER_SHIFT,0
+r2_L3_T.csv,s01f22,7334,E2,R_DAY,0
+r2_L3_T.csv,s03f06,7365,E2,R_DAY,0
