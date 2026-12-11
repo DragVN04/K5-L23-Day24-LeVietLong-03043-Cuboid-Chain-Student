@@ -1,8 +1,10 @@
-# Báo cáo Sprint Script & Đánh giá Cờ QC · Vòng 1 (T4)
+# Báo cáo Sprint Script & Đánh giá Cờ QC · Vòng 1 & Vòng 2 (T4–T6)
 
 - **Phụ trách:** Phạm Tiến Phát (`2A202603063` · `TB`)
 - **Tệp script kiểm tra:** [`ket-qua/checks.py`](checks.py)
-- **Tài liệu & dữ liệu đối chiếu:** [`ket-qua/script_eval_r1.json`](script_eval_r1.json), [`ket-qua/flags_eval_r1.csv`](flags_eval_r1.csv), [`ket-qua/audit_log_r1.csv`](audit_log_r1.csv)
+- **Tài liệu & dữ liệu đối chiếu:**
+  - Vòng 1: [`ket-qua/script_eval_r1.json`](script_eval_r1.json), [`ket-qua/flags_eval_r1.csv`](flags_eval_r1.csv), [`ket-qua/audit_log_r1.csv`](audit_log_r1.csv)
+  - Vòng 2: [`ket-qua/script_eval_r2.json`](script_eval_r2.json), [`ket-qua/flags_eval_r2.csv`](flags_eval_r2.csv), [`ket-qua/audit_log_r2.csv`](audit_log_r2.csv)
 
 ---
 
@@ -124,6 +126,58 @@ py -3.12 ket-qua/checks.py ket-qua/snapshots/r2_L<n>_<vai>.csv --data-vf <DATA_V
 
 ---
 
-## 6. Kết quả đo lại Vòng 2 (Cập nhật sau T6)
+## 6. Kết quả đo lại Vòng 2 (`--round 2`)
 
-*Chờ hoàn tất Vòng 2 (`T6`) để chạy `scripts/script_eval.py --round 2` với `ket-qua/schedule_r2.csv` và đối chiếu thay đổi recall/precision so với Vòng 1.*
+Evaluation chạy với `scripts/script_eval.py --round 2` trên [`ket-qua/schedule_r2.csv`](schedule_r2.csv) và [`ket-qua/audit_log_r2.csv`](audit_log_r2.csv) cho toàn bộ **6 snapshot trước sửa** Vòng 2: `r2_L1_T.csv`, `r2_L1_K1.csv`, `r2_L2_T.csv`, `r2_L2_K1.csv`, `r2_L3_T.csv`, `r2_L3_K1.csv` (toàn bộ 10 cờ Vòng 2 đã được mở đối chiếu qua `scripts/bev_viz.py` trên đúng snapshot).
+
+### 6.1 Tổng hợp Vòng 2 và so sánh Vòng 1 → Vòng 2
+
+| Chỉ số | Vòng 1 | Vòng 2 | Biến động |
+| --- | ---: | ---: | --- |
+| Tổng dòng audit (`audit_log`) | 132 | 32 | −75.8% (`132 → 32`) |
+| Số dòng so được (`audit_so_duoc`) | 103 | 28 | −72.8% (`103 → 28`) |
+| Ngoài mẫu (`audit_ngoai_mau`: `E5`) | 29 | 4 | −86.2% (`29 → 4`) |
+| Số cờ script phát (`co`) | 37 | 10 | −73.0% (`37 → 10`; riêng `L2` = `0` cờ) |
+| Số cờ khớp audit (`khop`) | 15 | 0 | `15 → 0` (toàn bộ lỗi hình học thuộc script đã xử lý trước khi chuyền) |
+| Recall tổng (`khop / audit_so_duoc`) | `0.146` (`15/103`) | `0.000` (`0/28`) | — |
+| Precision tối thiểu (`khop / co`) | `0.405` (`15/37`) | `0.000` (`0/10`) | — |
+| Dòng audit có cờ script (`co_bi_script_co = co`) | — | `0/32` | `32/32` dòng còn lại đều `khong` (`E8=24`, `E5=4`, `E6=2`, `E1=1`, `E4=1`) |
+
+**Giải thích tại sao `recall = 0/28 = 0.000` và `precision_toi_thieu = 0/10 = 0.000` ở Vòng 2 sau khi bật cổng QC (`ĐX-04`):**
+1. Khi áp dụng bắt buộc `ket-qua/checks.py` trước khi chuyền ở lượt `T` và `K1`, toàn bộ lỗi thật thuộc vùng phủ trực tiếp của script ở Vòng 1 (`E2`: `7 → 0` dòng; `E3`: `5 → 0` dòng; ca `R_CLASS_SIZE` trên `s04f22 #6068`) đã được tác giả xử lý dứt điểm trước khi xuất snapshot bàn giao, nên không còn lọt vào `audit_log_r2.csv`.
+2. Toàn bộ **`10 / 10` cờ** xuất hiện trên 6 snapshot trước sửa Vòng 2 thực chất chỉ là **`5` ca cờ nhầm đã xác minh từ Vòng 1** lặp lại ở cả bản `_T` và `_K1` (riêng `L2` không còn cờ nào ở cả `_T` và `_K1`):
+   - `L1` (`4` cờ `R_DAY`): `s03f22 #6107` (`_T`) / `#7286` (`_K1`) (`bottom = -1.728 m`, `ground_z = -1.275 m`, `dz = -0.452 m`); `s05f38 #6145` (`_T`) / `#7326` (`_K1`) (`bottom = -1.923 m`, `ground_z = -1.179 m`, `dz = -0.745 m`) — đều bị bụi cây/hàng rào kéo `ground_z` lên cao.
+   - `L3` (`6` cờ): `s01f22 #7332` (`_T` và `_K1`, `R_CENTER_SHIFT` giả do lốp dự phòng đuôi xe, nửa trước bị che); `s01f22 #7334` (`_T` và `_K1`, `R_DAY` giả do bụi cây dải phân cách); `s03f06 #7365` (`_T` và `_K1`, `R_DAY` giả do lề/xe cạnh bên kéo `ground_z = -1.564 m` trong khi đáy hộp `-1.941 m` khớp mặt đường).
+3. Trong `28` dòng `audit_so_duoc` còn tồn tại ở Vòng 2 (`co_bi_script_co = khong`), `24 / 28` (`85.7%`) là lỗi `E8` (cần ảnh camera), `2 / 28` là `E6` trên cụm điểm đơn lẻ (`#6015`, `#7372`), `1 / 28` là `E1` ngược đầu `180°` trên `Cyclist` (`#7346`, ngoài khả năng `mod 180°` của `R_YAW_PCA`), và `1 / 28` là `E4` trên xe chuyên dụng Huyết học (`#7315`, kích thước `4.98 × 2.24 × 2.14 m` nằm dưới ngưỡng `l >= 5.6 m` / `h >= 2.3 m` của `R_CLASS_SIZE`).
+
+### 6.2 Theo mã lỗi Vòng 2 (`theo_ma_loi`)
+
+| Mã lỗi | Số dòng audit (`audit_so_duoc`) | Số cờ (`co`) | Số khớp (`khop`) | Recall (`khop / audit`) | Precision tối thiểu (`khop / co`) | Ghi chú Vòng 2 |
+| --- | ---: | ---: | ---: | --- | --- | --- |
+| `E1` | 1 | 0 | 0 | `0.000` (`0/1`) | `null` (`0/0`) | Ca duy nhất (`#7346`) là ngược đầu `180°`, nằm ngoài giới hạn `mod 180°` của `R_YAW_PCA` (`mẫu số = 0`). |
+| `E2` | 0 | 8 | 0 | `null` (`0/0`) | `0.000` (`0/8`) | Không còn lỗi thật `E2` trong `audit_log_r2.csv` (`mẫu số = 0`), toàn bộ 8 cờ là 4 ca cờ nhầm đã xác minh lặp ở `_T`/`_K1`. |
+| `E3` | 0 | 0 | 0 | `null` (`0/0`) | `null` (`0/0`) | Không phát sinh cả lỗi audit lẫn cờ script (`mẫu số = 0`); `script_eval.py` không ghi mục `co = 0, audit = 0` vào JSON. |
+| `E4` | 1 | 0 | 0 | `0.000` (`0/1`) | `null` (`0/0`) | Ca duy nhất (`#7315`, `4.98×2.24×2.14 m`) dưới ngưỡng kích thước `R_CLASS_SIZE` (`mẫu số = 0`). |
+| `E6` | 2 | 0 | 0 | `0.000` (`0/2`) | `null` (`0/0`) | Hai hộp ảo `#6015` (17 điểm) và `#7372` (5 điểm phi mặt đất) không chạm ngưỡng `< 5` điểm hay `R_GROUND_GHOST` (`mẫu số = 0`). |
+| `E7` | 0 | 2 | 0 | `null` (`0/0`) | `0.000` (`0/2`) | Không có dòng audit `E7` ở Vòng 2 (`mẫu số = 0`), 2 cờ là cờ nhầm lặp trên `#7332`. |
+| `E8` | 24 | 0 | 0 | `0.000` (`0/24`) | `null` (`0/0`) | Chiếm `24/28` (`85.7%`) dòng so được; chưa có luật camera nên không phát cờ (`mẫu số = 0`). |
+| `E5` | *(4 ngoài mẫu)* | — | — | — | — | Giảm mạnh từ `29` xuống `4` ca thiếu vật (không có hộp sẵn để script gắn cờ). |
+
+### 6.3 Theo luật Vòng 2 (`theo_luat`)
+
+| Luật | Mã lỗi | Số cờ (`co`) | Số khớp (`khop`) | Precision tối thiểu (`khop / co`) | So với Vòng 1 |
+| --- | --- | ---: | ---: | --- | --- |
+| `R_DAY` | `E2` | 8 | 0 | `0.000` (`0/8`) | Giảm `20 → 8` cờ (`−60.0%`); `7` lỗi thật đã được dọn trước khi chuyền, chỉ còn 4 ca cờ nhầm lặp lại. |
+| `R_CENTER_SHIFT` *(mới)* | `E7` | 2 | 0 | `0.000` (`0/2`) | Giữ nguyên 1 ca cờ nhầm lặp trên `#7332` (`r2_L3_T`, `r2_L3_K1`). |
+| `R_SIZE` | `E3` | 0 | 0 | `null` (`0/0`) | Giảm `9 → 0` cờ (`−100%`), lỗi `E3` giảm `5 → 0`. |
+| `R_CLASS_SIZE` *(mới)* | `E4` | 0 | 0 | `null` (`0/0`) | Giảm `5 → 0` cờ (`−100%`), các xe van chở hàng/van nóc cao bất thường đã xử lý hết từ trước chuyền. |
+| `R_PTS` | `E6` | 0 | 0 | `null` (`0/0`) | Giảm `1 → 0` cờ (`−100%`). |
+| `R_OVERLAP` *(mới)* | `E6` | 0 | 0 | `null` (`0/0`) | Không phát sinh hộp trùng `BEV-IoU > 0.30` ở cả hai vòng. |
+| `R_GROUND_GHOST` *(mới)* | `E6` | 0 | 0 | `null` (`0/0`) | Không phát sinh hộp chỉ chứa điểm nền ở cả hai vòng. |
+| `R_YAW_PCA` *(mới)* | `E1` | 0 | 0 | `null` (`0/0`) | Không phát sinh hộp lệch góc ngoài `mod 180°` (ca `#7346` ngược `180°`). |
+
+### 6.4 Kết luận tổng hợp về Sprint Script & Cổng QC
+
+1. **Cổng QC `checks.py` phát huy tác dụng chặn trước khi chuyền:** Nhóm lỗi thuộc phạm vi phát hiện trực tiếp của script (`E2` + `E3`) giảm từ `12 / 132` (`9.1%`) ở Vòng 1 xuống **`0 / 32` (`0.0%`)** ở Vòng 2; tổng số cờ trên 6 snapshot trước sửa giảm **`73.0%`** (`37 → 10` cờ) và riêng `L2` đạt **`0` cờ**.
+2. **Đánh giá hiệu quả từng nhóm luật:** Ba luật phát hiện lỗi thực nhiều nhất khi chưa bật cổng QC ở Vòng 1 là `R_DAY` (`7/7 = 100%` ca `E2`), `R_SIZE` (`4/5 = 80.0%` ca `E3`) và luật mới `R_CLASS_SIZE` (`3/9` ca `E4` + cờ chéo `#6068`). Hai luật gây cờ nhầm lặp lại khi làm cổng QC là `R_DAY` (`13` cờ nhầm R1, `8` cờ nhầm lặp R2 do bụi cây/lề kéo `ground_z`) và `R_CENTER_SHIFT` (`2` cờ nhầm trên `#5778`/`#7332` do che khuất một mặt).
+3. **Giới hạn hiện tại của kiểm tra thuần LiDAR:** Sau khi cổng QC dọn sạch lỗi hình học cơ bản, `85.7%` (`24/28`) lỗi so được còn lại là `E8` (`occluded`), cùng `4` ca `E5` ngoài mẫu và `1` ca ngược đầu `180°` (`E1`) — các hạng mục này vẫn bắt buộc đối chiếu ảnh camera ở lượt kiểm và bước nghiệm thu QC5.
