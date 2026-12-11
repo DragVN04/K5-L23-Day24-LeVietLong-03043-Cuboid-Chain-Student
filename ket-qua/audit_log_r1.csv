@@ -112,3 +112,22 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s05f06,6051,Car,TB,TA,3,E8,nhe,co,K1,"Cam01 thấy hông và bánh sau xe xanh đậm, dải cây đỏ chắn phần đầu và thân dưới trên cam06. Bật occluded=1 [R-03043-01]"
 1,L2,s05f06,6054,Car,TB,TA,3,E8,nhe,co,K1,Xe tải xanh phía gần chắn một phần đầu xe trắng trên cam09. Cam08 xác nhận xe trắng. Bật occluded=1 [R-03043-01]
 1,L2,s05f06,6055,Car,TB,TA,3,E8,nhe,co,PL,Sedan xám phía gần chắn góc đuôi dưới bên trái của van đỏ trên cam03. Bật occluded=1 [R-03043-01]
+1,L3,s01f22,5947,Cyclist,TC,TB,3,E8,nhe,co,T,Xe hai bánh đi song song với xe máy #5946 và bị cột/xe gần che một phần trên cam03; bật occluded=1 [R-03043-01]
+1,L3,s02f22,5799,Car,TC,TB,3,E2,chinh,co,PL,"Đáy hộp lơ lửng cao hơn mặt đường 0,44 m theo R_DAY trên cam05; đã hạ z đáy chạm ground_z [R-03043-04]"
+1,L3,s02f22,5804,Car,TC,TB,3,E2,chinh,co,PL,"Đáy hộp cao hơn mặt đường 0,40 m theo R_DAY trên cam09; đã hạ z đáy chạm ground_z [R-03043-04]"
+1,L3,s02f22,5808,Cyclist,TC,TB,3,E8,nhe,co,PL,Xe máy/xe đạp bị thân xe con phía trước che phần lớn trên cam01; bật occluded=1 [R-03043-01]
+1,L3,s02f22,5809,Car,TC,TB,3,E8,nhe,co,PL,"Sedan ở xa r=49,6 m bị lan can và xe phía trước che một phần trên cam03; bật occluded=1 [R-03043-01]"
+1,L3,s03f06,5833,Car,TC,TB,3,E4,chinh,co,PL,"Van chở hàng màu bạc (có chữ quảng cáo chở hàng, không cửa kính bên) trên cam03 bị gán Car; đổi Truck [R-03043-05]"
+1,L3,s03f06,5838,Car,TC,TB,3,E4,chinh,co,PL,Van chở hàng trắng-xanh (chữ chở hàng) trên cam03 bị gán Car; đổi Truck [R-03043-05]
+1,L3,s03f06,5847,Car,TC,TB,3,E8,nhe,co,T,Sedan đỏ bị xe phía trước che phần thân dưới trên cam09; bật occluded=1 [R-03043-01]
+1,L3,s03f06,5956,Car,TC,TB,3,E8,nhe,co,T,Xe phía sau bị nóc xe Mercedes đen tiền cảnh che một phần trên cam03; bật occluded=1 [R-03043-01]
+1,L3,s03f06,5957,Car,TC,TB,3,E4,chinh,co,T,"Van chở hàng trắng thân cao (h=2,41 m) trên cam09 bị gán Car; đổi Truck [R-03043-05]"
+1,L3,s03f38,5887,Car,TC,TB,3,E8,nhe,co,PL,"Xe ở r=49,8 m bị nóc xe phía trước che một phần trên cam03; bật occluded=1 [R-03043-01]"
+1,L3,s04f38,5889,Car,TC,TB,3,E1,nang,co,PL,"Đèn hậu hướng về phía sau xe ego (-Y) trên cam05, ngược 180° so với đầu hộp; đã đảo yaw +180° [R-03043-03]"
+1,L3,s04f38,5897,Car,TC,TB,3,E8,nhe,co,PL,"Xe ở xa r=35,5 m bị góc xe gần và rào vàng che khuất một phần trên cam05; bật occluded=1 [R-03043-01]"
+1,L3,s04f38,5898,Car,TC,TB,3,E8,nhe,co,PL,Xe bị đuôi xe tải phía trước che nửa thân trên trên cam09; bật occluded=1 [R-03043-01]
+1,L3,s04f38,5900,Cyclist,TC,TB,3,E1,nang,co,PL,Người lái xe hai bánh hướng cùng chiều xe chạy ra trước (-Y) trên cam01/cam07 nhưng hộp quay ngược; đã đảo yaw +180° [R-03043-03]
+1,L3,s05f22,5915,Car,TC,TB,3,E1,nang,co,PL,"Cam03 nhìn rõ đuôi xe quay về ego (-Y), mũi xe hướng đi xa (+Y) nhưng hộp chỉ ngược; đã đảo yaw +180° [R-03043-03]"
+1,L3,s05f22,5915,Car,TC,TB,3,E8,nhe,co,PL,Xe con bị góc xe phía trước che bên trái trên cam03; bật occluded=1 [R-03043-01]
+1,L3,s05f22,5961,Cyclist,TC,TB,3,E3,chinh,co,T,"Cyclist có l=1,13 m quá ngắn so với chuẩn Bảng 4.3 (R_SIZE:E3); mở rộng l lên 1,75 m [R-03043-06]"
+1,L3,s05f22,5962,Cyclist,TC,TB,3,E3,chinh,co,T,"Cyclist có l=1,28 m quá ngắn so với chuẩn Bảng 4.3 (R_SIZE:E3); mở rộng l lên 1,75 m [R-03043-06]"
