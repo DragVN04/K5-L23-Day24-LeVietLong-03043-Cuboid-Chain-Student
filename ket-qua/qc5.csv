@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC5-001,L1,s01f06,7255,Car,43.627,dung,,,,no,"Cam05/cam09 thấy trọn mặt trước xe sáng màu, tách khỏi xe tối ở làn kế. LiDAR trong hộp có 76 điểm."
+QC5-002,L1,s01f06,7258,Car,43.689,dung,,,,no,"Cam01/cam03 thấy hông xe qua cọc chống cây, occluded phù hợp. LiDAR trong hộp có 68 điểm."
+QC5-003,L1,s01f38,7262,Car,13.058,dung,,,,no,Cam01/cam06 thấy rõ đuôi và hông sedan. Dấu đầu hộp theo hướng đầu xe. LiDAR trong hộp có 1147 điểm.
+QC5-004,L1,s01f38,7264,Car,47.170,dung,,,,no,Cam01/cam03 thấy đuôi sedan tối ở xa. Cụm điểm LiDAR nằm trên phần đuôi thấy được. LiDAR trong hộp có 53 điểm.
+QC5-005,L1,s01f38,7272,Cyclist,36.886,dung,,,,no,Cam03 thấy người áo tối sát ghi đông và bánh xe đạp xanh. Gốc cây và bụi che một phần. LiDAR trong hộp có 25 điểm.
+QC5-006,L1,s02f14,7274,Car,10.947,dung,,,,no,Cam01/cam03 thấy đuôi Mercedes. Dải điểm đuôi và đáy xe nằm trong hộp. LiDAR trong hộp có 967 điểm.
+QC5-007,L1,s02f14,7279,Car,9.629,dung,,,,no,Lan can chắn bánh trên cam01/cam03. Cụm điểm phần đầu và hông khớp hộp. LiDAR trong hộp có 1008 điểm.
+QC5-008,L1,s02f14,7280,Car,16.318,dung,,,,no,Sedan gần và lan can che đầu xe xám. Hộp bám vùng thân và đèn thấy được. LiDAR trong hộp có 384 điểm.
+QC5-009,L1,s03f22,7293,Pedestrian,29.550,dung,,,,no,Cam07/cam08 thấy người áo tối đứng riêng ở lối vào. Hộp khớp cụm người thẳng đứng. LiDAR trong hộp có 35 điểm.
+QC5-010,L1,s03f22,7294,Car,38.240,dung,,,,no,Cam05/cam09 thấy hông và đuôi SUV trắng ở giữa ngã tư. Hình học khớp cụm điểm. LiDAR trong hộp có 136 điểm.
+QC5-011,L1,s03f22,7296,Truck,46.448,chua_xac_minh,E4,,R-03043-05,yes,"Cam05/cam09 thấy van nóc cao phía sau SUV. SUV chắn phần lớn thân van, chưa thấy khoang đủ rõ để chốt Truck hay Bus. LiDAR trong hộp có 89 điểm."
+QC5-012,L1,s03f22,7298,Pedestrian,27.673,dung,,,,no,Cam08 thấy người áo tối tách khỏi người áo sáng bên cạnh. Dải điểm đứng nằm trong hộp. LiDAR trong hộp có 54 điểm.
+QC5-013,L1,s03f22,7301,Car,22.549,dung,,,,no,Cam07/cam08 thấy sedan trắng đỗ hàng ngoài. Cọc phía trước che một phần bánh. LiDAR trong hộp có 509 điểm.
+QC5-014,L1,s04f06,7308,Car,22.211,dung,,,,no,Cam08/cam09 thấy mặt trước xe tối. Cụm thân và nền gần bám đáy hộp. LiDAR trong hộp có 314 điểm.
+QC5-015,L1,s04f06,7310,Car,42.916,dung,,,,no,Cam01/cam03 thấy đuôi xe xanh bị sedan bạc gần che một phần. Cờ phù hợp. LiDAR trong hộp có 56 điểm.
+QC5-016,L1,s04f06,7312,Car,30.025,dung,,,,no,"Cam01/cam03 thấy xe trắng sau sedan xám, cờ che khuất đã bật. LiDAR trong hộp có 93 điểm."
+QC5-017,L1,s04f06,7318,Bus,42.734,dung,,,,no,Cam01/cam06 thấy hông xe buýt xanh. Lan can và sedan chắn phần dưới. LiDAR trong hộp có 426 điểm.
+QC5-018,L1,s05f38,7319,Car,17.808,dung,,,,no,Cam01/cam03 thấy hông và đuôi sedan trắng. Đáy nằm sát vệt bánh. LiDAR trong hộp có 538 điểm.
+QC5-019,L1,s05f38,7325,Car,13.628,chua_xac_minh,E7,,R-03043-06,yes,"Cam06 thấy đường mui sau bụi đỏ. Cam05 chỉ thấy bụi, cụm điểm gần che khuất nên chưa chốt được độ sâu và tâm xe. LiDAR trong hộp có 833 điểm."
+QC5-020,L1,s05f38,7326,Truck,39.019,dung,,,,no,"Cam05/cam09 thấy cabin và thùng xe qua bụi cây. Cờ E2 R_DAY do mẫu dải cây, ca cũ #5486 đã được giải thích trong báo cáo T4. LiDAR trong hộp có 286 điểm."
+QC5-021,L2,s01f14,5977,Bus,28.066,dung,,,,no,"Cam01/cam03 thấy đuôi xe buýt, sedan bạc che góc dưới. Cụm điểm đuôi bám hộp. LiDAR trong hộp có 552 điểm."
+QC5-022,L2,s02f06,5991,Cyclist,30.731,dung,,,,no,Cam01/cam03 thấy người áo sáng và xe đạp xanh. Xe máy áo đỏ phía trái tạo vùng chồng hình. LiDAR trong hộp có 56 điểm.
+QC5-023,L2,s02f06,5993,Bus,28.313,dung,,,,no,Cam05/cam09 thấy xe đỏ gần che mặt trước dưới của xe buýt. Cờ phù hợp. LiDAR trong hộp có 380 điểm.
+QC5-024,L2,s02f06,6060,Car,45.139,chua_xac_minh,E4,,R-03043-05,yes,Cam01/cam03 chỉ thấy đầu van xanh. Chưa thấy khoang và kính hông đủ rõ để phân loại Car hay Truck. LiDAR trong hộp có 72 điểm.
+QC5-025,L2,s02f06,8517,Car,35.176,dung,,,,no,"Cam07/cam08 thấy hông sedan xanh tách biệt sau bụi và cọc cây, occluded phù hợp. LiDAR trong hộp có 125 điểm."
+QC5-026,L2,s02f38,5996,Car,31.037,dung,,,,no,Cam01/cam03 thấy đuôi Mercedes tối màu. LiDAR xác nhận cụm đuôi đứng. LiDAR trong hộp có 128 điểm.
+QC5-027,L2,s02f38,5998,Car,4.980,dung,,,,no,Cam05/cam06 thấy xe trắng nhỏ sau lan can. Phần mui và thân thấy được khớp hộp. LiDAR trong hộp có 1229 điểm.
+QC5-028,L2,s03f14,6014,Cyclist,26.635,dung,,,,no,Cam01/cam03 thấy người và xe hai bánh sau trụ và dải cây. Cờ đã bật. LiDAR trong hộp có 75 điểm.
+QC5-029,L2,s04f22,6020,Car,11.414,dung,,,,no,Cam01/cam03 thấy hông và đuôi SUV xám. Điểm LiDAR khớp chiều thân. LiDAR trong hộp có 1243 điểm.
+QC5-030,L2,s04f22,6021,Car,15.782,dung,,,,no,"Cam05/cam09 thấy đầu sedan bạc. Hộp bám cụm xe, xe tải trắng nằm phía sau. LiDAR trong hộp có 771 điểm."
+QC5-031,L2,s04f22,6033,Car,37.424,dung,,,,no,Cam01/cam03 thấy mặt trước sedan trắng bị xe xám gần che góc đầu. LiDAR trong hộp có 78 điểm.
+QC5-032,L2,s04f22,6035,Car,39.446,dung,,,,no,"Cam01/cam03 thấy mặt trước xe sáng màu, đủ căn cứ hướng và lớp. LiDAR trong hộp có 73 điểm."
+QC5-033,L2,s04f22,6036,Car,15.155,sai,E8,nhe,R-03043-01,no,Cam05/cam06 thấy đầu xe đỏ gần che hông sau sedan bạc. Snapshot hiện để occluded=0. LiDAR trong hộp có 876 điểm.
+QC5-034,L2,s04f22,6039,Car,35.332,dung,,,,no,"Cam01/cam03 thấy mặt trước xe xanh, xe bạc gần che góc đầu và thân dưới. LiDAR trong hộp có 80 điểm."
+QC5-035,L2,s04f22,6064,Car,31.440,dung,,,,no,Cam05/cam09 thấy nóc và đầu xe trắng phía sau hai xe gần. Điểm thưa phù hợp vùng còn thấy. LiDAR trong hộp có 36 điểm.
+QC5-036,L2,s04f22,6068,Car,30.652,chua_xac_minh,E4,,R-03043-05,yes,"Van trắng #6068 có nhiều cửa kính. Hộp cao 2,24 m khớp điểm nóc khoảng 0,50 m và nền khoảng −1,73 m. Chờ chốt Car hay Bus. LiDAR trong hộp có 345 điểm."
+QC5-037,L2,s04f22,6069,Pedestrian,13.917,dung,,,,no,Cam07/cam08 thấy người áo nâu đứng độc lập cạnh xe hai bánh. Cụm điểm người khớp hộp. LiDAR trong hộp có 144 điểm.
+QC5-038,L2,s05f06,6048,Car,12.322,chua_xac_minh,E7,,R-03043-06,yes,"Cam06 chỉ thấy đoạn mui xe sau bụi đỏ. Điểm trong hộp lẫn điểm dải cây, chưa tách được vị trí thân và tâm. LiDAR trong hộp có 944 điểm."
+QC5-039,L2,s05f06,6049,Car,7.220,chua_xac_minh,E3,,R-03043-06,yes,"Cam05/cam09 thấy mặt trên hộp cắt một phần nóc MPV. Độ hụt chiều cao gần ngưỡng 15%, cần đo lại mốc nền tại bánh và dải điểm nóc. LiDAR trong hộp có 2203 điểm."
+QC5-040,L2,s05f06,6052,Car,3.870,dung,,,,no,Cam07/cam08 thấy mũi và hông MPV trắng gần. Hình học bám cụm LiDAR. LiDAR trong hộp có 3761 điểm.
+QC5-041,L3,s01f22,7330,Car,20.226,dung,,,,no,Cam05/cam09 thấy mặt trước sedan xanh rõ. Điểm khớp đầu và hông. LiDAR trong hộp có 336 điểm.
+QC5-042,L3,s01f22,7337,Car,37.285,dung,,,,no,"Cam05/cam09 thấy sedan sáng ở xa, phân biệt được với xe hai bên. LiDAR trong hộp có 90 điểm."
+QC5-043,L3,s02f22,7342,Car,12.985,dung,,,,no,Cam01/cam06 thấy mặt trước và hông sedan bạc. Dải bánh và đáy trong giới hạn. LiDAR trong hộp có 823 điểm.
+QC5-044,L3,s02f22,7345,Car,29.268,dung,,,,no,Cam05/cam09 thấy đuôi xe tối bị lan can và xe gần che một phần. LiDAR trong hộp có 123 điểm.
+QC5-045,L3,s02f22,7348,Car,49.569,dung,,,,no,Cam01/cam03 thấy đầu xe tối sau lan can. Cụm thưa khớp phía đầu. LiDAR trong hộp có 33 điểm.
+QC5-046,L3,s02f22,7350,Pedestrian,19.394,dung,,,,no,Cam08/cam09 thấy người áo tối trên lối đi. Hộp khớp cụm người đứng. LiDAR trong hộp có 65 điểm.
+QC5-047,L3,s02f22,7351,Pedestrian,27.545,dung,,,,no,"Cam01/cam03 thấy người áo xanh ở nhà chờ, phần chân bị che. Cờ phù hợp. LiDAR trong hộp có 32 điểm."
+QC5-048,L3,s03f06,7359,Truck,14.795,dung,,,,no,"Cam01/cam03 thấy van giao hàng có khoang hàng, xe gần che hông dưới. LiDAR trong hộp có 649 điểm."
+QC5-049,L3,s03f06,7361,Car,31.318,dung,,,,no,Cam01/cam03 còn thấy đuôi xe đỏ phía sau xe tải thùng hở. Cờ phù hợp. LiDAR trong hộp có 21 điểm.
+QC5-050,L3,s03f06,7362,Cyclist,38.559,dung,,,,no,"Cam01/cam03 xác nhận người áo vàng có xe hai bánh, dải cây và cọc che phần dưới. LiDAR trong hộp có 37 điểm."
+QC5-051,L3,s03f06,7364,Truck,21.957,sai,E3,chinh,R-03043-06,no,"Cam01/cam03 thấy nóc cabin vượt mặt trên hộp. 12 điểm trên cabin quanh z=−0,164 m, nền gần z=−1,954 m. Chiều cao ước tính 1,79 m, hộp 1,468 m, hụt khoảng 18%. LiDAR trong hộp có 95 điểm."
+QC5-052,L3,s03f06,7365,Car,35.946,dung,,,,no,Cam01/cam07 xác nhận xe khuất giữa làn. Cờ E2 R_DAY trùng ca #5956 đã đối chiếu lề cây trong báo cáo T4. LiDAR trong hộp có 33 điểm.
+QC5-053,L3,s03f38,7368,Car,17.661,dung,,,,no,"Cam08/cam09 thấy mặt trước xe trắng, điểm thân và đáy nằm trong hộp. LiDAR trong hộp có 520 điểm."
+QC5-054,L3,s03f38,7370,Cyclist,21.233,dung,,,,no,Cam08/cam09 thấy người đang điều khiển xe hai bánh ở làn sát lề. LiDAR trong hộp có 131 điểm.
+QC5-055,L3,s04f38,7382,Car,27.370,dung,,,,no,Cam05/cam09 thấy xe phía sau bị đuôi xe ben và lan can che một phần. LiDAR trong hộp có 56 điểm.
+QC5-056,L3,s04f38,7384,Car,48.113,dung,,,,no,Cam08/cam09 thấy mũi xe xanh ở xa tách khỏi xe khác. Dải điểm đầu xe phù hợp. LiDAR trong hộp có 45 điểm.
+QC5-057,L3,s05f22,7386,Car,14.322,dung,,,,no,"Cam01/cam03 thấy đuôi sedan bạc, hướng hộp theo đầu xe đi xa. LiDAR trong hộp có 503 điểm."
+QC5-058,L3,s05f22,7388,Car,17.039,dung,,,,no,"Cam08/cam09 thấy mặt trước và hông xe bạc gần, dải điểm khớp hình học. LiDAR trong hộp có 505 điểm."
+QC5-059,L3,s05f22,7391,Car,31.356,dung,,,,no,"Cam01/cam03 thấy cọc đỏ trắng chắn một phần đầu dưới sedan trắng, cờ đã bật. LiDAR trong hộp có 207 điểm."
+QC5-060,L3,s05f22,7396,Truck,45.750,dung,,,,no,Cam05/cam09 thấy đầu xe tải phía sau xe con. Hộp bám cụm điểm thân xe tải. LiDAR trong hộp có 87 điểm.
