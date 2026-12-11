@@ -20,3 +20,14 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s04f22,6068,Car,TB,TA,2,E8,nhe,co,T,"Người đứng phía đuôi xe che một phần góc cửa sau van trắng trên cam05/cam06. Hộp T cao 2,24 m, gần khớp nóc LiDAR z≈0,50 m và nền z≈−1,73 m. Bản T vòng 2 kế thừa trạng thái từ vòng 1. Bật occluded=1 [R-03043-01][ĐX-01]",khong
 2,L2,s04f22,6070,Car,TB,TA,2,E8,nhe,co,K1,"Sedan tối màu phía gần che góc đầu phải của xe tối màu phía sau trên cam07/cam08. Hộp do K1 vòng 1 thêm, bản T vòng 2 kế thừa cờ. Bật occluded=1 [R-03043-01][ĐX-01]",khong
 2,L2,s05f06,6046,Car,TB,TA,2,E8,nhe,co,PL,Cọc sát lề che phần đầu của xe trắng trên cam06. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s01f22,,Pedestrian,TC,TA,3,E5,chinh,co,T,"Cam01/cam03 thấy người áo xanh cạnh tủ bên lề, phần chân bị dải cây che. Có cụm riêng 22 điểm LiDAR khớp thân người ở 33,49 m. Bổ sung hộp ID #8530 trong K2 [R-03043-02][ĐX-03]",khong
+2,L3,s01f22,7334,Car,TC,TA,3,E8,nhe,co,PL,Cam05/cam09 thấy thân cây và dải cây chắn phần dưới xe bạc. Vùng kính và hông còn thấy. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s01f22,7335,Cyclist,TC,TA,3,E8,nhe,co,T,Xe máy của người áo đen gần hơn che phần đầu và bánh trước của xe người áo xanh trên cam01/cam03. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s02f22,,Car,TC,TA,3,E5,chinh,co,T,"Cam05/cam09 thấy mui, kính và đầu xe trắng riêng phía sau #7344, bị xe gần che thân dưới. Có 44 điểm LiDAR ở 38,40 m. Căn chiều cao 1,91 m theo điểm nóc và nền lân cận. Bổ sung hộp ID #8531 trong K2 [R-03043-02][ĐX-03]",khong
+2,L3,s02f22,7346,Cyclist,TC,TA,3,E1,nang,co,PL,"Cam08/cam09 cho thấy bánh trước và tay lái ở phía +Y, đối diện đầu +X cũ nằm phía đuôi xe. Đảo yaw khoảng 180°, từ 4,746 rad sang 1,604 rad [R-03043-03]",khong
+2,L3,s03f06,7355,Truck,TC,TA,3,E8,nhe,co,PL,Sedan đen phía gần che góc dưới bên trái van đỏ trên cam01/cam03. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s03f38,7369,Car,TC,TA,3,E8,nhe,co,PL,Cam03 thấy góc dưới bên trái đuôi xe trắng bị sedan đen phía gần che. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s03f38,7372,Car,TC,TA,3,E6,chinh,co,PL,"Cam01/cam03 chỉ xác nhận nóc sedan gần #7367 trong vùng chiếu. Hộp xa 49,80 m có 5 điểm LiDAR trên cùng một dải, z từ −0,348 đến −0,347 m. Thiếu bằng chứng về một xe riêng ở vị trí hộp. Bỏ hộp [R-03043-02][ĐX-03]",khong
+2,L3,s04f38,7379,Car,TC,TA,3,E8,nhe,co,PL,Cam07 thấy sedan đỏ phía gần che một phần đuôi xe xám. Cam03 cũng thấy xe đỏ chắn góc dưới bên phải. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s05f22,7391,Car,TC,TA,3,E8,nhe,co,PL,Cọc đỏ trắng che một phần đầu dưới và bánh xe trắng trên cam01/cam03. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L3,s05f22,7397,Cyclist,TC,TA,3,E8,nhe,co,T,Cọc đỏ trắng che một phần xe và chân người lái đội mũ trắng trên cam01/cam07. Bật occluded=1 [R-03043-01][ĐX-01],khong
