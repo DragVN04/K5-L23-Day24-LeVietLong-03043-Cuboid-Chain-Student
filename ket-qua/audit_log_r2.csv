@@ -3,3 +3,20 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L3,s04f38,,Cyclist,TC,TB,2,E5,nang,co,T,"Bổ sung Cyclist áo/mũ đen sau rào vàng bên làn xe đạp (cam09, 33 điểm LiDAR, r=26,75 m <= 30 m), occluded=1 -> ID #8528 [R-03043-02][ĐX-03]",khong
 2,L1,s02f14,,Car,TA,TB,3,E5,chinh,co,T,"Bổ sung MPV trắng băng qua ngã tư sau hàng rào sắt cạnh #7283 trên cam09 (120 điểm LiDAR trong hộp, r=41,60 m ở dải 30–50 m), occluded=1 -> ID #8529 [R-03043-02][ĐX-03]",khong
 2,L1,s04f06,7315,Car,TA,TB,3,E4,chinh,co,T,"Cam05 xác nhận xe chuyên dụng Trung tâm Huyết học Chiết Giang có đèn hiệu nóc và thân thùng kín (4,98x2,24x2,14 m), đổi Car thành Truck [R-03043-05]",khong
+2,L2,s01f14,5972,Car,TB,TA,2,E8,nhe,co,PL,"Cam09 thấy mui và một phần đầu xe xa ngay sau sedan bạc gần hơn. Cam08 thấy thân xe gần che phần trước, chỉ còn dải điểm LiDAR phía trên của xe xa. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s02f06,5980,Car,TB,TA,2,E8,nhe,co,PL,Trụ sáng tiền cảnh che một dải hông sedan bạc trên cam06. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s02f06,5983,Car,TB,TA,2,E8,nhe,co,PL,Trụ lan can phía gần che phần thân dưới và phía đuôi xe bạc trên cam06. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s02f06,5990,Car,TB,TA,2,E8,nhe,co,K1,Cam01/cam03 thấy góc thân xe phía trước lộ ra bên phải Mercedes gần hơn. LiDAR có 27 điểm ở vị trí hộp xa. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s02f06,5991,Cyclist,TB,TA,2,E8,nhe,co,PL,Xe hai bánh và người áo đỏ phía gần che phần đầu xe của người mặc áo sáng trên cam01/cam07. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s02f38,5999,Car,TB,TA,2,E8,nhe,co,PL,Lan can dải phân cách che vùng bánh và thân dưới của sedan đỏ sẫm trên cam05. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s03f14,6013,Car,TB,TA,2,E8,nhe,co,K1,"Cam01/cam03 thấy mui và cửa kính xe trắng ở xa, phần thân dưới bị các xe phía gần che. Hộp có 8 điểm LiDAR, tâm cách 49,94 m. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s03f14,6014,Cyclist,TB,TA,2,E8,nhe,co,PL,Trụ và dải cây tiền cảnh che một phần thân dưới của người đi xe hai bánh trên cam01/cam07. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s03f14,6015,Car,TB,TA,2,E6,chinh,co,PL,"Cam09 chỉ xác nhận xe đỏ gần đã có hộp #6011. Cam05/cam08 không thấy xe riêng ở tâm hộp này. Có 17 điểm LiDAR cùng một dải trên cao z từ −0,278 đến −0,276 m, thiếu bằng chứng xác định thân xe riêng. Bỏ hộp [R-03043-02][ĐX-03]",khong
+2,L2,s04f22,6034,Car,TB,TA,2,E8,nhe,co,K1,Xe xanh trắng phía gần che hông và một phần đầu xe trắng trên cam07. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s04f22,6038,Car,TB,TA,2,E8,nhe,co,K1,Xe tối màu phía gần chắn phần đầu bên phải của xe phía sau trên cam05/cam09. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s04f22,6041,Car,TB,TA,2,E8,nhe,co,K1,"Cam07 thấy đầu xe trắng và cụm điểm LiDAR riêng, xe xanh trắng phía gần che phần hông. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s04f22,6042,Car,TB,TA,2,E8,nhe,co,K1,Cam07 thấy lưới tản nhiệt xe phía sau giữa hai xe phía gần. Phần hai bên thân xe bị che. K1 vòng 1 làm mất cờ đã có ở bản T vòng 1. Bật occluded=1 [R-03043-01][ĐX-01],khong
+2,L2,s04f22,6064,Car,TB,TA,2,E8,nhe,co,K1,"Hai xe phía gần che phần đầu dưới và bánh của xe trắng phía sau trên cam05/cam09. Hộp do K1 vòng 1 thêm, bản T vòng 2 kế thừa cờ. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s04f22,6068,Car,TB,TA,2,E8,nhe,co,T,"Người đứng phía đuôi xe che một phần góc cửa sau van trắng trên cam05/cam06. Hộp T cao 2,24 m, gần khớp nóc LiDAR z≈0,50 m và nền z≈−1,73 m. Bản T vòng 2 kế thừa trạng thái từ vòng 1. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s04f22,6070,Car,TB,TA,2,E8,nhe,co,K1,"Sedan tối màu phía gần che góc đầu phải của xe tối màu phía sau trên cam07/cam08. Hộp do K1 vòng 1 thêm, bản T vòng 2 kế thừa cờ. Bật occluded=1 [R-03043-01][ĐX-01]",khong
+2,L2,s05f06,6046,Car,TB,TA,2,E8,nhe,co,PL,Cọc sát lề che phần đầu của xe trắng trên cam06. Bật occluded=1 [R-03043-01][ĐX-01],khong
