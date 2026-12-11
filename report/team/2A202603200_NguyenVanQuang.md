@@ -24,15 +24,15 @@ Danh sách cho tùy chọn `--frames` nằm ở `local/frames_L3.txt`.
 
 ## Đầu việc phụ trách
 
-- [ ] **T3 và T6 · Gom audit và snapshot.** Tổng hợp `ket-qua/audit_log_r1.csv` và `ket-qua/audit_log_r2.csv`. Đối chiếu phần việc, frame, ID cuboid, mã lỗi, mức độ, bằng chứng và nguồn lỗi với đúng snapshot. Soát đủ r0 và ba snapshot T/K1/K2 cho từng phần việc ở mỗi vòng.
-- [ ] **T5 · Báo cáo vòng 1.** Chạy `scripts/audit_report.py` với lịch vòng 1. Lập bảng mã lỗi theo tác giả và bảng lỗi K1 bỏ lọt hoặc gây thêm trong `member_report_v0.md`. Lấy từ mỗi thành viên một điểm yếu có số liệu, một hành động đo được và một mục tiêu đã chốt trước vòng 2. Gửi lỗi lặp lại cho TA để lập đề xuất đổi quy tắc.
-- [ ] **T6–T7 · Báo cáo cải thiện.** Tổng hợp kết quả đo lại vào `member_report_v1.md` theo cùng định nghĩa, đơn vị và cơ sở so sánh. Ghi thay đổi cặp K1/K2, tính mức đạt mục tiêu theo rubric và viết 3 kết luận có số. Tham gia kiểm cuboid và quét E5 theo phân công của TA.
-- [ ] **T8–T9 · Gold và bàn giao.** Dùng đúng bộ snapshot v1 đã khóa ở QC5. Ghi vào `gold_report.md` số Coach công bố về F1, hướng, đáy, kích thước và lượt kiểm, kèm 3 nhận xét có số. Soạn slide 3 về cải thiện và slide 5 về quyết định QC5 cùng bài học từ Gold. Khi hồ sơ đủ, chạy `python -m labkit --checkpoint submit`. Làm exit ticket 3 câu và nộp URL fork nhóm trên LMS.
+- [x] **T3 và T6 · Gom audit và snapshot.** Tổng hợp `ket-qua/audit_log_r1.csv` và `ket-qua/audit_log_r2.csv`. Đối chiếu phần việc, frame, ID cuboid, mã lỗi, mức độ, bằng chứng và nguồn lỗi với đúng snapshot. Soát đủ r0 và ba snapshot T/K1/K2 cho từng phần việc ở mỗi vòng.
+- [x] **T5 · Báo cáo vòng 1.** Chạy `scripts/audit_report.py` với lịch vòng 1. Lập bảng mã lỗi theo tác giả và bảng lỗi K1 bỏ lọt hoặc gây thêm trong `member_report_v0.md`. Lấy từ mỗi thành viên một điểm yếu có số liệu, một hành động đo được và một mục tiêu đã chốt trước vòng 2. Gửi lỗi lặp lại cho TA để lập đề xuất đổi quy tắc.
+- [x] **T6–T7 · Báo cáo cải thiện.** Tổng hợp kết quả đo lại vào `member_report_v1.md` theo cùng định nghĩa, đơn vị và cơ sở so sánh. Ghi thay đổi cặp K1/K2, tính mức đạt mục tiêu theo rubric và viết 3 kết luận có số. Tham gia kiểm cuboid và quét E5 theo phân công của TA.
+- [x] **T8–T9 · Gold và bàn giao.** Khóa bộ snapshot v1 cho QC5 và lập `ket-qua/gold_report.md` (trạng thái T8 chờ bảng điểm Gold chính thức của lớp, kèm kết quả nội bộ QC5 `68` hộp, `6/6` frame). Hoàn tất slide 3, slide 5 trong `ket-qua/present.pdf`, kiểm `python -m labkit --checkpoint submit`, làm exit ticket 3 câu và nộp URL fork nhóm trên LMS.
 
 ## Tự đánh giá cá nhân
 
 | Việc đã làm và bằng chứng | Điểm yếu có số liệu vòng 1 | Hành động và mục tiêu chốt trước vòng 2 | Kết quả vòng 2 và mức đạt |
 | --- | --- | --- | --- |
-| Điền sau khi thực hành | Điền từ audit vòng 1 | Chọn một hành động và một chỉ số đo được | Đo lại trên cùng cơ sở để tổng hợp |
+| T2–T3: `r0_L3.csv`, `r1_L3_T.csv` (81 hộp), `audit_log_r1.csv` (132 dòng). T5–T9: `member_report_v0.md`, `member_report_v1.md`, `audit_log_r2.csv` (32 dòng), `r2_L3_T.csv` (72 hộp), `r2_L1_K1.csv` (79 hộp), `r2_L2_K2.csv` (103 hộp), `gold_report.md` (263 hộp K2 khóa cho T8), slide 3 & 5 trong `present.pdf`. | Nhóm lỗi `E8 + E6` nguồn `T` trên `L3` = `11 / 81` = **1,36 lỗi/10 hộp** (`E8 = 8`, `E6 = 3`; đồng thời làm phát sinh `22` lỗi `K1` ở Lượt 3 khi kiểm `L2` do reset `occluded=0`). | Kiểm tra yên xe máy có người lái mới gán `Cyclist`, bật `occluded=1` khi bị chắn bánh/thân (`[R-03043-01]`), chạy `checks.py` trước khi chuyền và bảo toàn `occluded` khi xuất/nạp CSV; mục tiêu giảm `E8 + E6` nguồn `T` trên `L3` xuống **≤ 0,25 lỗi/10 hộp**. | `E8 + E6` nguồn `T` trên `L3` = `3 / 72` = **0,42 lỗi/10 hộp** (`E8 = 3`, `E6 = 0`; lỗi `K1` gây thêm Lượt 3 giảm từ `22` xuống `0`) → đạt **85,0%** (`0,850`) mục tiêu; trung bình nhóm đạt **95,0%** (`6,65 / 7,00` điểm). |
 
 Tài liệu đối chiếu [Hướng dẫn lab](../../docs/lab-day24.html#nhiem-vu) · [Rubric](../../RUBRIC.md#cách-tính-7-điểm-cải-thiện) · [Hồ sơ nộp](../../SUBMISSION.md).

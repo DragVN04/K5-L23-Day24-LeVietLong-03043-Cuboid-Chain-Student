@@ -27,7 +27,7 @@ Danh sách cho tùy chọn `--frames` nằm ở `local/frames_L2.txt`.
 - [x] **T4 · Viết luật.** Chép `scripts/checks_starter.py` thành `ket-qua/checks.py`. Phân công mỗi thành viên viết hoặc kiểm thử một luật mới dựa trên audit vòng 1. Tích hợp ít nhất 3 luật mới để có tổng cộng ít nhất 6 luật, mỗi luật mới có một ví dụ bắt đúng.
 - [x] **T4 · Đo và giải thích kết quả.** Chạy `scripts/script_eval.py` trên snapshot `_T` và `_K1` của cả L1–L3, kể cả phần việc chưa có dòng audit. Trong `script_report.md`, ghi recall và precision theo mã lỗi, số cờ và precision theo luật, kèm tử số/mẫu số. Giải thích `null` khi mẫu số bằng 0. Mở cờ chưa khớp audit bằng `scripts/bev_viz.py` trên đúng snapshot. Ghi tối đa 3 ví dụ cờ đúng và 2 ví dụ cờ nhầm từ dữ liệu, dùng ca tự tạo riêng để minh họa luật mới khi thiếu ca thật.
 - [x] **T5–T7 · Đo lại và hỗ trợ QC5.** Gửi lỗi lặp từ script cho TA để lập đề xuất. Hướng dẫn cả nhóm dùng cổng QC, sau đó đo lại với `--round 2` và `schedule_r2.csv`. Tham gia kiểm cuboid và quét E5 theo phân công của TA.
-- [ ] **T9 · Trình bày.** Soạn slide 4 về luật hiệu quả và recall/precision. Tổng hợp 5 slide của nhóm thành `ket-qua/present.pdf`, dùng bảng, biểu đồ hoặc sơ đồ theo quy định nộp bài. Làm exit ticket 3 câu và nộp URL fork nhóm trên LMS.
+- [x] **T9 · Trình bày.** Soạn slide 4 về luật hiệu quả và recall/precision. Tổng hợp 5 slide của nhóm thành `ket-qua/present.pdf`, dùng bảng, biểu đồ hoặc sơ đồ theo quy định nộp bài. Làm exit ticket 3 câu và nộp URL fork nhóm trên LMS.
 
 ## Tự đánh giá cá nhân
 
